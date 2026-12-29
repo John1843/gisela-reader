@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gisela — RSS reader for iPhone and iPad</title>
+<meta name="description" content="Follow your favourite sites, read at your own pace or listen to articles with Gisela for iPhone and iPad.">
+<link rel="icon" href="icon.png">
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#101e43;font:1rem/1.55 system-ui,sans-serif;background:linear-gradient(#edf5ff,white 52rem)}
+header,main,footer{width:min(1120px,89%);margin:auto}
+header,footer,.brand,nav{display:flex;align-items:center;justify-content:space-between;gap:1.3rem}
+header,footer{padding:1.6rem 0}
+.brand{font-size:1.55rem;font-weight:700;letter-spacing:-.05em;gap:.6rem}
+img{border-radius:24%}
+a{color:inherit;text-underline-offset:5px}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{display:grid;grid-template-columns:1.15fr 1fr;gap:7%;align-items:center;padding:5rem 0 7rem}
+h1,h2,h3{font:normal  clamp(3.6rem,7.2vw,6.3rem)/1 Georgia,serif;letter-spacing:-.06em;margin:1.4rem 0}
+em,small{color:#064bdb}
+small{font-size:.88rem;letter-spacing:.08em;font-weight:650;text-transform:uppercase}
+p{color:#42516a;margin:0 0 1.6rem}
+.intro p{font-size:1.25rem;max-width:36ch}
+.cta,button{display:inline-flex;align-items:center;background:#064bdb;color:white;text-decoration:none;border:none;border-radius:2rem;font:600 1rem system-ui;padding:.95rem 1.45rem;cursor:pointer}
+.cta:hover,button:hover{background:#10369c}
+article{background:white;padding:1.35rem;border-radius:1.7rem;box-shadow:0 24px 65px #17459921,0 2px 5px #17459912}
+svg{width:100%;display:block;border-radius:1rem;margin-bottom:1.3rem}
+h2{font-size:2.3rem;margin:.7rem 0}
+article p{font:1.2rem/1.5 Georgia,serif;margin-bottom:1rem}
+button{background:#eaf2ff;color:#0641c0;padding:.75rem 1.1rem}
+button:hover{color:white}
+[hidden]{display:none}
+#features{display:grid;grid-template-columns:repeat(3,1fr);gap:5%;padding:2rem 0;border-block:1px solid #ccd9eb}
+h3{font-size:1.85rem;letter-spacing:-.035em}
+footer{flex-wrap:wrap}
+@media(max-width:760px){section,#features{grid-template-columns:1fr;gap:1rem;padding:2rem 0}article{margin-top:1.5rem}nav{gap:.8rem;font-size:.92rem}header{gap:.4rem}.brand{font-size:1.3rem}h1{font-size:clamp(3rem,12vw,5rem)}}
+</style>
+</head>
+<body>
+<header><div class="brand"><img src="icon.png" alt="" width="44" height="44">Gisela</div>
+<nav><a href="#features">Features</a><a href="mailto:apps3011@icloud.com">Support</a></nav></header>
+<main>
+<section>
+<div class="intro">
+<small>RSS reader for iPhone and iPad</small>
+<h1>Your news,<br><em>at your pace.</em></h1>
+<p>Bring your favourite blogs and news sites together in Gisela. Read over coffee or listen on the way to work.</p>
+<a class="cta" href="#features">Explore Gisela</a>
+</div>
+<article>
+<svg viewBox="0 0 440 228" aria-hidden="true">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#83bfff"/><stop offset="1" stop-color="#ffecce"/></linearGradient></defs>
+<path fill="url(#sky)" d="M0 0h440v228H0z"/>
+<circle fill="#fff5ca" cx="294" cy="83" r="42"/>
+<path fill="#779edb" d="M0 97L53 63 94 94 165 36 248 111 272 103 306 120 384 61 440 94V173H0"/>
+<path fill="#eef7ff" d="M94 94L165 36 219 85 169 60 175 78 151 62zM345 91L384 61 416 80 385 72 376 82 373 76z"/>
+<path fill="#356ad0" d="M0 79Q50 124 130 126L212 152H0M440 86L347 132 258 152H440"/>
+<path fill="#8bcaff" d="M0 151H440V228H0z"/>
+<path fill="#fff4cd" d="M257 155h76l-59 4 48 4-70 3 49 4-16 3 45 4-76 2 45-5-60-3 47-7-34-3 46-3z"/>
+<path fill="#123781" d="M0 115Q42 144 110 156L175 166 0 176M440 129L338 161 440 164"/>
+<path fill="#0d2453" d="M0 177Q82 170 144 198T319 228H0M440 170Q403 202 322 228H440"/>
+<path fill="#fff" d="M207 137v43h-26zM211 147v33h15z"/><path fill="#112e69" d="M178 183h52l-8 6h-37z"/>
+</svg>
+<small>Sample article</small>
+<h2>The first ferry</h2>
+<p id="story">At six, the lake is still enough to hold a second sky. Then the first ferry leaves the pier, folding the mountains into little blue waves.</p>
+<button hidden type="button">▶ &nbsp; Listen to sample</button>
+</article>
+</section>
+<div id="features">
+<div><h3>Follow the sites you love</h3><p>Add a feed or import your subscriptions from an OPML file. Export your list whenever you like.</p></div>
+<div><h3>Read or listen</h3><p>Customise the reader or let Apple’s built-in voices read articles aloud. Your reading history stays on your device.</p></div>
+<div><h3>Start for free</h3><p>Follow one feed and read up to five articles a day without a Gisela account. Gisela Pro removes both limits.</p></div>
+</div>
+</main>
+<footer><span>Gisela</span><a href="privacy.html">Privacy policy</a></footer>
+<script>
+if ('speechSynthesis' in window && 'SpeechSynthesisUtterance' in window) {
+    const button = document.querySelector('button');
+    const label = button.textContent;
+    let active;
+    button.hidden = false;
+    button.onclick = () => {
+        if (active) {
+            active = null;
+            speechSynthesis.cancel();
+            button.textContent = label;
+            return;
+        }
+        const voice = new SpeechSynthesisUtterance(document.querySelector('#story').textContent);
+        voice.lang = 'en-GB';
+        active = voice;
+        button.textContent = '■   Stop listening';
+        voice.onend = voice.onerror = event => {
+            if (active !== voice) return;
+            active = null;
+            button.textContent = event.type === 'error' ? 'Audio unavailable · Retry' : label;
+        };
+        speechSynthesis.speak(voice);
+    };
+    addEventListener('pagehide', () => { if (active) button.click(); });
+}
+</script>
+</body></html>
